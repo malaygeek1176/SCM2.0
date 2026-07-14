@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+
+    <link rel="stylesheet" th:href="@{/css/output.css}">
+
+</head>
+<body>
+    <div class="bg-gray-200 w-1/2 p-4 flex flex-col justify-center items-center space-y-3 mx-auto mt-4">
+        <h1 class="text-2xl font-bold" th:text="${name}">Welcome to home page</h1>
+        <p class="text-xl text-gray-700">Youtube Channel : <span th:text="${youtubeChannel}"></span></p>
+        <p>Github Repo Link : <span th:text="${githubRepo}"></span></p>
+
+        <a th:href="${githubRepo}">Click here to open</a>
+
+        <p class="text-gray-600">
+            Spring Boot is a framework built on top of the spring framework and used to create standalone, production ready java applications with minimal configuration.
+            It reduces manual configuration by providing features like Auto configuration, Starter dependencies and Embedded servers
+        </p>
+        <div>
+            <button class="px-3 py-3 rounded bg-blue-700 text-white hover:bg-blue-600">Click Here</button>
+        </div>
+    </div>
+
+    <!--Flow bite content -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</body>
+</html>
